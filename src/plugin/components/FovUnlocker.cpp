@@ -14,8 +14,8 @@
 import mmh;
 
 namespace {
-constexpr uintptr_t OFFSET_OS = 0x1467230;
-constexpr uintptr_t OFFSET_CN = 0x1466230;
+constexpr uintptr_t OFFSET_OS = 0x04C3070;
+constexpr uintptr_t OFFSET_CN = 0x04CB370;
 
 void HkSetFieldOfView(void* instance, float value) noexcept;
 

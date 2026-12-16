@@ -9,8 +9,8 @@
 #include <Windows.h>
 
 namespace {
-constexpr uintptr_t OFFSET_OS = 0x55B0764;
-constexpr uintptr_t OFFSET_CN = 0x55B0764;
+constexpr uintptr_t OFFSET_OS = 0x5421C9C;
+constexpr uintptr_t OFFSET_CN = 0x5428C9C;
 } // namespace
 
 namespace z3lx::plugin {
